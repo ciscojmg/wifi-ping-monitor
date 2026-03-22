@@ -1,0 +1,15 @@
+{
+  "name": "wifi-ping-monitor",
+  "version": "1.0.0",
+  "description": "Monitor de conectividad WiFi con ping periódico, KPIs y heatmap",
+  "main": "src/server.js",
+  "engines": {
+    "node": "16.20.2"
+  },
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
